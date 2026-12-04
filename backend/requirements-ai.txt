@@ -1,0 +1,7 @@
+# Optional AI upgrades. FINDORA runs without these and reports the active fallback.
+# Install only when your Python/platform has compatible wheels.
+open-clip-torch>=2.24
+torch>=2.2
+faiss-cpu>=1.8
+ultralytics>=8.3
+boto3>=1.34
